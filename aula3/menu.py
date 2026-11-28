@@ -19,4 +19,4 @@ while opcao != "0":
     elif opcao == "0":
         print("opcao 0")
     else:
-        print("não encontrado")   
+        print("não encontrado")
