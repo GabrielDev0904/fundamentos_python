@@ -7,13 +7,13 @@
 
 #------------------------------------------
 
-frutas = ["maça", "banana", "abóbora", "tomate", "morango"]
+#frutas = ["maça", "banana", "abóbora", "tomate", "morango"]
 
-print(frutas)
-print(f"A fruta do indice 2 é: {frutas[2]}")
+#print(frutas)
+#print(f"A fruta do indice 2 é: {frutas[2]}")
 
-frutas.append("pera")
-print(frutas)
+#frutas.append("pera")
+#print(frutas)
 
-frutas.insert(0, "carambola")
-print(frutas)
+#frutas.insert(0, "carambola")
+#print(frutas)
